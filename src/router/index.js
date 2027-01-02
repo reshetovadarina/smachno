@@ -31,7 +31,21 @@ const routes = [
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  routes
+  routes,
+  scrollBehavior() {
+    return { top: 0, left: 0 }
+  }
+})
+
+router.afterEach(() => {
+  window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+  document.documentElement.scrollTop = 0
+  document.body.scrollTop = 0
+
+  const appContainer = document.getElementById('app')
+  if (appContainer) {
+    appContainer.scrollTop = 0
+  }
 })
 
 export default router
