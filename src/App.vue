@@ -24,8 +24,9 @@ provide(THEME_KEY, {
 <style scoped>
 .container {
   width: 100%;
-  margin: 0;
-  padding: 32px 64px 64px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
   font-family: var(--font-text);
 }
 
