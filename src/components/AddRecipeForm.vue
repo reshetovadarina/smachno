@@ -189,7 +189,7 @@ watch(
         <textarea
           id="steps-area"
           v-model="stepsText"
-          rows="4"
+          rows="8"
           class="steps-textarea"
           placeholder="Кожен крок з нового рядка"
         ></textarea>
@@ -316,9 +316,11 @@ watch(
 
 .steps-textarea {
   width: 100%;
+  min-height: 180px;
   padding: 12px 16px;
   font-family: var(--font-text);
   font-size: 0.95rem;
+  line-height: 1.5;
   color: #241911;
   background-color: #ffffff;
   border: 1px solid var(--border-default);
